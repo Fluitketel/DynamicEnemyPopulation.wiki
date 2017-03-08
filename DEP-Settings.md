@@ -1,3 +1,13 @@
+# Table of contents
+- [General settings](#general-settings)
+- [Performance settings](#performance-settings)
+- [Location types](#location-types)
+- [Class names](#class-names)
+  * [Military forces](#military-forces)
+  * [Guerilla forces](#guerilla-forces)
+  * [Vehicles](#vehicles)
+  * [Static weapons](#static-weapons)
+
 # General settings
 ### dep_side
 * Units spawned by DEP will be on this side
@@ -275,3 +285,8 @@ Heavy machine gun tripod
 
 ### dep_static_gmg
 Grenade machine gun
+***
+
+***
+
+***
