@@ -285,8 +285,3 @@ Heavy machine gun tripod
 
 ### dep_static_gmg
 Grenade machine gun
-***
-
-***
-
-***
