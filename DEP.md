@@ -1,4 +1,4 @@
-Dynamic Enemy Population or DEP is a script for Arma 3 which populates the entire map with enemies. A built in caching system is used to only spawn enemies when players are close.
+**Dynamic Enemy Population** or **DEP** is a script for Arma 3 which populates the entire map with enemies. A built in caching system is used to only spawn enemies when players are close.
 
 ## What's included?
 * garrisoned buildings
