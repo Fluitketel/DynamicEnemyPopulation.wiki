@@ -15,4 +15,4 @@ Dynamic Enemy Population or DEP is a script for Arma 3 which populates the entir
 2. Put the following code in your mission's init.sqf:
 `[] execVM "DEP\init.sqf";`
 3. Modify the DEP/settings.sqf file to set custom units and vehicles, custom enemy amounts and more!
-4. [More information](https://fluitarma.wordpress.com/dep-settings/) about possible settings.
+4. [More information](https://github.com/Fluitketel/DynamicEnemyPopulation/wiki/DEP-Settings) about possible settings.
