@@ -46,13 +46,23 @@
 
 ### dep_safe_zone
 * Define locations where you don’t want enemy locations, like your base.
-* possible values: position or array with positions
+* possible values: position or array of positions
 * default value: []
 
 ### dep_safe_rad
 * Safe zone radius in meters. Each safe zone defined in dep_safe_zone will have this radius.
 * possible values: integer greater than 0
 * default value: 800
+
+### dep_act_bl
+* Define blacklisted locations where you temporarily don’t want enemy locations to spawn. Can be changed while during the mission.
+* possible values: array of positions
+* default value: []
+
+### dep_act_bl_force
+* Force despawning of enemies in blacklisted locations
+* possible values: boolean (true or false)
+* default value: false
 
 ### dep_map_margin
 * Distance in meters from the edges of the map where enemies can spawn.
